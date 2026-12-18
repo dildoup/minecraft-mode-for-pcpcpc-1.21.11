@@ -1,0 +1,8 @@
+{
+  "item.swordfanm.mech_ostroty": "МечОстроты",
+  "item.swordfanm.mech_ostroty.description": "M — молния; V — добыча 3×3; B — защитный щит.",
+  "key.category.swordfanm": "SwordFanm",
+  "key.swordfanm.lightning": "МечОстроты: удар молнией",
+  "key.swordfanm.excavate": "МечОстроты: добыча 3×3",
+  "key.swordfanm.shield": "МечОстроты: щит"
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "swordfanm",
+  "version": "${version}",
+  "name": "SwordFanm",
+  "description": "Добавляет МечОстроты с тремя особыми способностями.",
+  "authors": ["SwordFanm"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.swordfanm.SwordFanm"],
+    "client": ["com.swordfanm.SwordFanmClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
